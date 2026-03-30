@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visions of Peace | May Peace Prevail on Earth</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #0056b3;
+            --light-blue: #e0f2fe;
+            --accent-blue: #7dd3fc;
+            --white: #ffffff;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(180deg, var(--light-blue) 0%, var(--white) 100%);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            position: relative;
+        }
+
+        .dove-icon {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 20px;
+            fill: var(--primary-blue);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: var(--text-light);
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        /* Quotes Section */
+        .quotes-container {
+            padding: 80px 20px;
+            background: rgba(255, 255, 255, 0.5);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .quote-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 86, 179, 0.05);
+            max-width: 400px;
+            border: 1px solid var(--accent-blue);
+            transition: transform 0.3s ease;
+        }
+
+        .quote-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .quote-text {
+            font-style: italic;
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            color: var(--primary-blue);
+        }
+
+        .author {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Interaction Section */
+        .wish-section {
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .btn-wish {
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            background-color: var(--primary-blue);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 86, 179, 0.3);
+        }
+
+        .btn-wish:hover {
+            background-color: #003d80;
+            transform: scale(1.05);
+        }
+
+        #wish-display {
+            margin-top: 30px;
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            font-weight: 300;
+            min-height: 40px;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid var(--accent-blue);
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        /* Background Clouds/Decoration */
+        .cloud {
+            position: absolute;
+            background: white;
+            border-radius: 100px;
+            opacity: 0.6;
+            z-index: -1;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .quote-card { max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Decorative Elements -->
+    <div class="cloud" style="width: 200px; height: 60px; top: 10%; left: 5%;"></div>
+    <div class="cloud" style="width: 150px; height: 50px; top: 20%; right: 10%;"></div>
+    <div class="cloud" style="width: 300px; height: 80px; bottom: 15%; left: 10%;"></div>
+
+    <header>
+        <!-- SVG Dove Icon -->
+        <svg class="dove-icon" viewBox="0 0 24 24">
+            <path d="M21,5C19.89,4.65 18.67,4.46 17.4,4.42L16.9,4.41C15.53,4.42 14.28,4.93 13.32,5.75C12.44,6.5 11.83,7.5 11.58,8.63C11.5,8.5 11.39,8.37 11.27,8.25C10.1,7.08 8.2,7.08 7.03,8.25L6.32,8.96C6.03,9.25 5.88,9.63 5.88,10C5.88,10.38 6.03,10.75 6.32,11.04L7.03,11.75C7.32,12.04 7.7,12.19 8.08,12.19C8.46,12.19 8.84,12.04 9.13,11.75L9.84,11.04C10.04,10.84 10.2,10.61 10.31,10.36C10.5,11.13 10.92,11.81 11.5,12.35L11.5,15.5L9.5,17.5L10.92,18.92L12.5,17.33L14.08,18.92L15.5,17.5L13.5,15.5L13.5,12.09C14.5,11.53 15.28,10.63 15.68,9.54C16.21,9.84 16.8,10 17.43,10C19.09,10 20.43,8.66 20.43,7C20.43,6.27 20.17,5.6 19.74,5.08C20.17,5 20.6,5 21,5Z" />
+        </svg>
+        
+        <h1>Peace Begins With Us</h1>
+        <p class="subtitle">A collective wish for a world defined by harmony, compassion, and the silent strength of unity.</p>
+        <p style="color: var(--primary-blue); font-weight: 600;">#WorldPeace #Unity</p>
+    </header>
+
+    <section class="quotes-container">
+        <div class="quote-card">
+            <p class="quote-text">"Peace is not merely a distant goal that we seek, but a means by which we arrive at that goal."</p>
+            <p class="author">— Martin Luther King Jr.</p>
+        </div>
+        <div class="quote-card">
+            <p class="quote-text">"If we are to teach real peace in this world... we shall have to begin with the children."</p>
+            <p class="author">— Mahatma Gandhi</p>
+        </div>
+        <div class="quote-card">
+            <p class="quote-text">"Peace begins with a smile."</p>
+            <p class="author">— Mother Teresa</p>
+        </div>
+    </section>
+
+    <section class="wish-section">
+        <h2 style="margin-bottom: 20px; font-family: 'Playfair Display', serif;">Send a Wish to the World</h2>
+        <button class="btn-wish" onclick="generateWish()">Make a Wish for Peace</button>
+        <div id="wish-display"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Vision of Peace. Designed with hope for a better tomorrow.</p>
+        <p style="margin-top: 10px;">May every heart find its quiet harbor.</p>
+    </footer>
+
+    <script>
+        const wishes = [
+            "May every child sleep without fear.",
+            "May kindness be the language we all speak.",
+            "May borders become bridges of friendship.",
+            "May the sound of laughter replace the echoes of conflict.",
+            "May we find strength in our diversity.",
+            "May peace prevail in every corner of the earth.",
+            "May love be the compass that guides our steps."
+        ];
+
+        function generateWish() {
+            const display = document.getElementById('wish-display');
+            const randomIndex = Math.floor(Math.random() * wishes.length);
+            
+            display.style.opacity = 0;
+            
+            setTimeout(() => {
+                display.innerText = wishes[randomIndex];
+                display.style.transition = 'opacity 1s ease';
+                display.style.opacity = 1;
+            }, 300);
+        }
+    </script>
+</body>
+</html>
